@@ -97,7 +97,8 @@ scripts/eval.py   evaluation of the trained models from the Hugging Face Hub
 @inproceedings{balim2026modelbasedonline,
   title     = {Model-Based Online Decision Making via Generative Trajectory Planning},
   author    = {Balim, Haldun and Du, Yilun and Li, Na},
-  booktitle = {Advances in Neural Information Processing Systems},
-  year      = {2026}
+  booktitle = {The Fortieth Annual Conference on Neural Information Processing Systems},
+  year      = {2026},
+  url       = {https://openreview.net/forum?id=mYWFATP3F9}
 }
 ```
